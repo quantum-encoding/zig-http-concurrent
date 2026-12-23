@@ -238,6 +238,7 @@ zig build quantum     # Build Quantum Curl HTTP engine
 
 - **Zig Version**: 0.16.0-dev.3091+ (run `zig version` to check)
 - **OS**: Linux, macOS, Windows, or any Zig-supported target (no libc required)
+- **Build mode**: `zig build -Doptimize=ReleaseSafe`, which keeps Zig's bounds and overflow checks on in an optimised build, which a program that reads what a server sends should have.
 - **Memory**: ~2-4MB per concurrent worker thread
 
 ### Production Checklist
